@@ -1,0 +1,888 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natura Bienestar — Consultora Oficial en Argentina</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#A43500',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C84B16',
+        'light-on-primary-container': '#FFFAF9',
+        'light-secondary': '#3B6849',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#BCEFC7',
+        'light-on-secondary-container': '#183D25',
+        'light-tertiary': '#725950',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F5DECD',
+        'light-on-tertiary-container': '#3B2E22',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F5',
+        'light-on-background': '#25190F',
+        'light-surface': '#FFF8F5',
+        'light-surface-dim': '#ECD6C4',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1E8',
+        'light-surface-container': '#FFEADA',
+        'light-surface-container-high': '#FBE4D2',
+        'light-surface-container-highest': '#F5DECD',
+        'light-on-surface': '#25190F',
+        'light-surface-variant': '#FEDBD0',
+        'light-on-surface-variant': '#59413A',
+        'light-outline': '#8C7168',
+        'light-outline-variant': '#E0BFB5',
+        'light-inverse-surface': '#3B2E22',
+        'light-inverse-on-surface': '#FFEEE1',
+        'light-inverse-primary': '#FFB59B',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB59B',
+        'dark-on-primary': '#5C1A00',
+        'dark-primary-container': '#C84B16',
+        'dark-on-primary-container': '#FFFAF9',
+        'dark-secondary': '#A1D2AC',
+        'dark-on-secondary': '#07381D',
+        'dark-secondary-container': '#255235',
+        'dark-on-secondary-container': '#BCEFC7',
+        'dark-tertiary': '#D8C3B2',
+        'dark-on-tertiary': '#3B2E22',
+        'dark-tertiary-container': '#534437',
+        'dark-on-tertiary-container': '#FFEEE1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1C1107',
+        'dark-on-background': '#F5DECD',
+        'dark-surface': '#1C1107',
+        'dark-surface-dim': '#1C1107',
+        'dark-surface-bright': '#44372A',
+        'dark-surface-container-lowest': '#160C04',
+        'dark-surface-container-low': '#25190F',
+        'dark-surface-container': '#291D12',
+        'dark-surface-container-high': '#34271C',
+        'dark-surface-container-highest': '#403226',
+        'dark-on-surface': '#F5DECD',
+        'dark-surface-variant': '#59413A',
+        'dark-on-surface-variant': '#E0BFB5',
+        'dark-outline': '#A88A81',
+        'dark-outline-variant': '#59413A',
+        'dark-inverse-surface': '#F5DECD',
+        'dark-inverse-on-surface': '#3B2E22',
+        'dark-inverse-primary': '#AA3700',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '200ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Barra de navegación superior -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 md:px-page-margin h-20 flex items-center justify-between gap-4">
+        <a href="#" class="inline-flex items-center gap-2.5 text-light-on-surface shrink-0">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">eco</span>
+          </span>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Natura Bienestar</span>
+        </a>
+
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-8">
+          <a href="#categorias" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Categorías</span>
+          </a>
+          <a href="#promociones" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Promociones</span>
+          </a>
+          <a href="#asesoria" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Asesoría</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="https://wa.me/5491100000000?text=Hola!%20Quiero%20hacer%20un%20pedido%20Natura" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary px-5 py-2.5 rounded-full transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span class="font-body text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Pedir por WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. Sección Principal (Hero) -->
+      <section class="py-12 md:py-section bg-light-surface">
+        <div class="max-w-7xl mx-auto px-4 md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-6 flex flex-col items-start gap-6">
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">verified</span>
+              <span class="font-body text-label-sm" data-design-text-token="label-sm">Consultora Oficial Natura Argentina</span>
+            </span>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Cosmética sustentable que cuida tu piel y el planeta</h1>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">Te ofrecemos asesoramiento personalizado para tu rutina diaria, envíos rápidos en el día y promociones exclusivas del ciclo actual.</p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <!-- COMPONENT: button-primary -->
+              <a href="#promociones" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary px-6 py-3.5 rounded-full transition-colors duration-state-change ease-state-change">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Ver Catálogo del Ciclo</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="https://wa.me/5491100000000?text=Hola!%20Quisiera%20recibir%20asesoramiento%20gratuito" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 bg-light-surface-container-lowest text-light-secondary border border-light-secondary hover:bg-light-secondary-container hover:text-light-on-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary px-6 py-3.5 rounded-full transition-colors duration-state-change ease-state-change">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Asesorarme gratis</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded-xl p-3 md:p-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCEtgqT4tnt4twlSfC9aC5zBESWlCif7RZDlzAiNZCyILCYYuJ82_IiEUU4DhSLoJZ-KUzIzKiSiRuOXACPT_54lVYvsmzlJkxYs7lkTjpptF-afl013aAodTeORqXjFVRBl2KJR9KVBpbpelCiJwYpL3UxRCqVnb-q5RcZ-YdCdhslF192aVx92chpuCKpr7qZsq6FUmKPTb9NgadkY33xH12JobymuJk3krVKvN1UIsSsNWynKXPPzGOghv0wCkMWrA" alt="Productos botánicos y cremas naturales de Natura sobre piedra travertino con hojas de eucalipto" class="w-full h-72 sm:h-96 lg:h-[440px] object-cover rounded-lg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Categorías Destacadas -->
+      <section id="categorias" class="py-12 md:py-section bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-4 md:px-page-margin flex flex-col gap-10">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Categorías destacadas
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Explorá nuestras líneas formuladas con activos de la biodiversidad amazónica y fórmulas veganas.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <!-- COMPONENT: card-interactive -->
+            <a href="#promociones" data-category-trigger="cuidados" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded-md p-6 flex flex-col justify-between gap-5 transition-colors duration-card-hover ease-card-hover">
+              <div class="flex flex-col gap-4">
+                <span class="inline-flex items-center justify-center w-12 h-12 rounded-md bg-light-secondary-container text-light-on-secondary-container">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">spa</span>
+                </span>
+                <header class="flex flex-col gap-1.5">
+                  <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Cuidados Diarios</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Línea Tododia: cremas corporales y jabones</p>
+                </header>
+              </div>
+              <div class="pt-2 flex items-center gap-1.5 text-light-secondary">
+                <span class="font-body text-label-md" data-design-text-token="label-md">Explorar línea</span>
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <!-- COMPONENT: card-interactive -->
+            <a href="#promociones" data-category-trigger="perfumeria" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded-md p-6 flex flex-col justify-between gap-5 transition-colors duration-card-hover ease-card-hover">
+              <div class="flex flex-col gap-4">
+                <span class="inline-flex items-center justify-center w-12 h-12 rounded-md bg-light-secondary-container text-light-on-secondary-container">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">air_freshener</span>
+                </span>
+                <header class="flex flex-col gap-1.5">
+                  <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Perfumería</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Fragancias exclusivas Kaiak, Essencial y Humor</p>
+                </header>
+              </div>
+              <div class="pt-2 flex items-center gap-1.5 text-light-secondary">
+                <span class="font-body text-label-md" data-design-text-token="label-md">Explorar línea</span>
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <!-- COMPONENT: card-interactive -->
+            <a href="#promociones" data-category-trigger="rostro" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded-md p-6 flex flex-col justify-between gap-5 transition-colors duration-card-hover ease-card-hover">
+              <div class="flex flex-col gap-4">
+                <span class="inline-flex items-center justify-center w-12 h-12 rounded-md bg-light-secondary-container text-light-on-secondary-container">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">face_retouching_natural</span>
+                </span>
+                <header class="flex flex-col gap-1.5">
+                  <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Rostro y Antiseñales</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Línea Chronos con activos de la biodiversidad</p>
+                </header>
+              </div>
+              <div class="pt-2 flex items-center gap-1.5 text-light-secondary">
+                <span class="font-body text-label-md" data-design-text-token="label-md">Explorar línea</span>
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <!-- COMPONENT: card-interactive -->
+            <a href="#promociones" data-category-trigger="cabello" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded-md p-6 flex flex-col justify-between gap-5 transition-colors duration-card-hover ease-card-hover">
+              <div class="flex flex-col gap-4">
+                <span class="inline-flex items-center justify-center w-12 h-12 rounded-md bg-light-secondary-container text-light-on-secondary-container">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">brush</span>
+                </span>
+                <header class="flex flex-col gap-1.5">
+                  <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Cabello y Maquillaje</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Línea Lumina y Una</p>
+                </header>
+              </div>
+              <div class="pt-2 flex items-center gap-1.5 text-light-secondary">
+                <span class="font-body text-label-md" data-design-text-token="label-md">Explorar línea</span>
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Catálogo Interactivo y Promociones del Ciclo -->
+      <section id="promociones" class="py-12 md:py-section bg-light-surface">
+        <div class="max-w-7xl mx-auto px-4 md:px-page-margin flex flex-col gap-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-3 max-w-2xl">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Catálogo y promociones del ciclo
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Filtrá por categoría y consultá el stock disponible con entrega inmediata en Argentina.
+              </p>
+            </div>
+            <span id="catalog-count" class="font-body text-label-md text-light-secondary tabular-nums" data-design-text-token="label-md">
+              Mostrando 8 productos
+            </span>
+          </div>
+
+          <!-- Filtros interactivos por categoría -->
+          <div role="tablist" aria-label="Filtrar catálogo por categoría" class="flex flex-wrap items-center gap-2.5">
+            <button type="button" role="tab" aria-selected="true" data-filter="todas" class="catalog-filter-btn px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary border border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span class="font-body text-label-md" data-design-text-token="label-md">Todas</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="cuidados" class="catalog-filter-btn px-5 py-2.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span class="font-body text-label-md" data-design-text-token="label-md">Cuidados Diarios</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="perfumeria" class="catalog-filter-btn px-5 py-2.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span class="font-body text-label-md" data-design-text-token="label-md">Perfumería</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="rostro" class="catalog-filter-btn px-5 py-2.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span class="font-body text-label-md" data-design-text-token="label-md">Rostro y Antiseñales</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="cabello" class="catalog-filter-btn px-5 py-2.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span class="font-body text-label-md" data-design-text-token="label-md">Cabello y Maquillaje</span>
+            </button>
+          </div>
+
+          <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <!-- Producto 1: Cuidados Diarios -->
+            <!-- COMPONENT: card-action -->
+            <article data-category="cuidados" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-4">
+              <div class="flex flex-col gap-4">
+                <div class="relative rounded-DEFAULT overflow-hidden bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBLj3b58Ig-BPR9Jzv3NSZfpSNg6lmk__F-Y2ZKQpjTbg9yciJsVfYoDFRua_0eS1uwbaCXz47XGnZN0kXA_l-Vjje0ePybluZORWwwnBH725yNCp_F-VoH1KIanNM8LGulb6pyYv8O3lZFBl_fIVtTnRSaHmHkDvInFMtpr0ah3o-6bJIxdG6ZhfxsI4UC_oOKOZp5QkO3G8TJIadwdSDkAhyvK55El49pZwzQieY9WAIGUhEmffuxkS8ZfTIJ" alt="Pulpa Hidratante Ekos Castaña" class="w-full h-52 object-cover">
+                  <!-- COMPONENT: badge-status -->
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 inline-flex items-center px-3 py-1 rounded-full bg-light-primary text-light-on-primary">
+                    <span class="font-body text-label-sm tabular-nums" data-design-text-token="label-sm">25% OFF</span>
+                  </span>
+                </div>
+
+                <header class="flex flex-col gap-1">
+                  <h3 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Pulpa Hidratante Ekos Castaña</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cuidados Diarios · 75 g</p>
+                </header>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <div class="flex items-baseline gap-2">
+                  <span class="font-body text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">$14.850</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">$19.800</span>
+                </div>
+                <footer>
+                  <a href="https://wa.me/5491100000000?text=Hola!%20Quiero%20consultar%20stock%20de%20Pulpa%20Hidratante%20Ekos%20Casta%C3%B1a" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary hover:bg-light-primary-container px-4 py-2.5 rounded-full transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                    <span class="font-body text-label-md text-center" data-design-text-token="label-md">Consultar stock por WhatsApp</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Producto 2: Perfumería -->
+            <!-- COMPONENT: card-action -->
+            <article data-category="perfumeria" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-4">
+              <div class="flex flex-col gap-4">
+                <div class="relative rounded-DEFAULT overflow-hidden bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwQEKZMUXGYXWbpexqBk18hq0N43lJksDubmBgtfUUdx-AMU_2Nr2PME25vJc1B8RSFN5kjM6UKexeZOzVaJdR-_vpduDfOdObX7CZ4Btuf9ueLCr0O1D0Fn-4BhxU2EpGjJYoThq5a1DL0NB24YoZzetpkYtlg-4z0gVgFjFWK6jRAoRMPn_X-9XS4kzM9Sgm8YJhlNGx2q6RwBVK79_yANQekuBjA2MTFRCYYB0hiWdNuKGgcM_yoW0fikvLMA" alt="Perfume Kaiak Clásico Eau de Toilette" class="w-full h-52 object-cover">
+                  <!-- COMPONENT: badge-status -->
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 inline-flex items-center px-3 py-1 rounded-full bg-light-primary text-light-on-primary">
+                    <span class="font-body text-label-sm tabular-nums" data-design-text-token="label-sm">25% OFF</span>
+                  </span>
+                </div>
+
+                <header class="flex flex-col gap-1">
+                  <h3 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Perfume Kaiak Clásico</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Perfumería · 100 ml</p>
+                </header>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <div class="flex items-baseline gap-2">
+                  <span class="font-body text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">$38.400</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">$51.200</span>
+                </div>
+                <footer>
+                  <a href="https://wa.me/5491100000000?text=Hola!%20Quiero%20consultar%20stock%20de%20Perfume%20Kaiak%20Cl%C3%A1sico" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary hover:bg-light-primary-container px-4 py-2.5 rounded-full transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                    <span class="font-body text-label-md text-center" data-design-text-token="label-md">Consultar stock por WhatsApp</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Producto 3: Rostro y Antiseñales -->
+            <!-- COMPONENT: card-action -->
+            <article data-category="rostro" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-4">
+              <div class="flex flex-col gap-4">
+                <div class="relative rounded-DEFAULT overflow-hidden bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMQHQL08NklNfNO7tcKWufAc4q_EaWvg91qqyKH0Qqrc7YKrjjMvEAz07rwHeOjdT0BYRB__28eKi3b6XCxuhlgcLRHdcCMeInyEZXczhhGtOygsQMW-npMKD6p2SZfh1Uub2Pofeom-NiwAAat2ZfDUg9CLDKAWlwZ_qzfsSOVHp5QZcZTrWlCZONC8jW-OLZK5vRobnscCYq1WbWRUqDY-rBVrU_RC391xiiY1s786oBwXYEL8DkvkIljrEC_A" alt="Sérum Intensivo Antiseñales Chronos" class="w-full h-52 object-cover">
+                  <!-- COMPONENT: badge-status -->
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 inline-flex items-center px-3 py-1 rounded-full bg-light-primary text-light-on-primary">
+                    <span class="font-body text-label-sm tabular-nums" data-design-text-token="label-sm">25% OFF</span>
+                  </span>
+                </div>
+
+                <header class="flex flex-col gap-1">
+                  <h3 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Sérum Intensivo Chronos</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Rostro y Antiseñales · 30 ml</p>
+                </header>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <div class="flex items-baseline gap-2">
+                  <span class="font-body text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">$34.200</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">$45.600</span>
+                </div>
+                <footer>
+                  <a href="https://wa.me/5491100000000?text=Hola!%20Quiero%20consultar%20stock%20de%20S%C3%A9rum%20Intensivo%20Chronos" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary hover:bg-light-primary-container px-4 py-2.5 rounded-full transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                    <span class="font-body text-label-md text-center" data-design-text-token="label-md">Consultar stock por WhatsApp</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Producto 4: Cuidados Diarios -->
+            <!-- COMPONENT: card-action -->
+            <article data-category="cuidados" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-4">
+              <div class="flex flex-col gap-4">
+                <div class="relative rounded-DEFAULT overflow-hidden bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrChHB0unjV_dsGOtkf1A8KIDcbBpHynHJ-u8fGskfrPnCadbxIO7l1_-nfvWvtwdEIGvHIdk14W1G9hgHXPUxlvHwrvPFxNtWGuhBceFEijTf0tPDE0-x9FBRZ2C5t2ohY2HvTzHZHmSNUXXjMBiAsmIxTykk2J0n2ea3RQC3DQ_CqqMya8reo6M6cmIPpbGKklnuSjRxBu1uyQp80WmI9ejGo2BhCtM4Tc27V6ihQEqhyeriFgeYuWWWyg5kN7zQ" alt="Crema Nutritiva Corporal Tododia" class="w-full h-52 object-cover">
+                  <!-- COMPONENT: badge-status -->
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 inline-flex items-center px-3 py-1 rounded-full bg-light-primary text-light-on-primary">
+                    <span class="font-body text-label-sm tabular-nums" data-design-text-token="label-sm">25% OFF</span>
+                  </span>
+                </div>
+
+                <header class="flex flex-col gap-1">
+                  <h3 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Crema Nutritiva Tododia</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cuidados Diarios · 400 ml</p>
+                </header>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <div class="flex items-baseline gap-2">
+                  <span class="font-body text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">$16.500</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">$22.000</span>
+                </div>
+                <footer>
+                  <a href="https://wa.me/5491100000000?text=Hola!%20Quiero%20consultar%20stock%20de%20Crema%20Nutritiva%20Tododia" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary hover:bg-light-primary-container px-4 py-2.5 rounded-full transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                    <span class="font-body text-label-md text-center" data-design-text-token="label-md">Consultar stock por WhatsApp</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Producto 5: Perfumería -->
+            <!-- COMPONENT: card-action -->
+            <article data-category="perfumeria" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-4">
+              <div class="flex flex-col gap-4">
+                <div class="relative rounded-DEFAULT overflow-hidden bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAqwAaqfpXeslfT58kHZjK0EDsgCkRtDyuWx9M4MXLjezY5nBv-FFHZn9Z3RHhP-ixrdKgLnuvYek15LhxvKUvueh1Y8rLyd5dSLRupxcvKz7oZJFmcLnjdX2-HRSfl6zSiSKPVVngjHC8J_fKgf6QKAcm8CRx4YfNRUbI4ll6F8YjwHNzoc9_X93LrrlEUzVW6Q8S6l_B2sh8vYrf__LrikJJdJznAWDqn6qdkArjTmgtlsDnBVR0lYM81IB7DTeO2bCQO" alt="Perfume Essencial Exclusivo Floral" class="w-full h-52 object-cover">
+                  <!-- COMPONENT: badge-status -->
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 inline-flex items-center px-3 py-1 rounded-full bg-light-primary text-light-on-primary">
+                    <span class="font-body text-label-sm tabular-nums" data-design-text-token="label-sm">20% OFF</span>
+                  </span>
+                </div>
+
+                <header class="flex flex-col gap-1">
+                  <h3 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Essencial Exclusivo Floral</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Perfumería · 100 ml</p>
+                </header>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <div class="flex items-baseline gap-2">
+                  <span class="font-body text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">$54.900</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">$68.600</span>
+                </div>
+                <footer>
+                  <a href="https://wa.me/5491100000000?text=Hola!%20Quiero%20consultar%20stock%20de%20Essencial%20Exclusivo%20Floral" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary hover:bg-light-primary-container px-4 py-2.5 rounded-full transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                    <span class="font-body text-label-md text-center" data-design-text-token="label-md">Consultar stock por WhatsApp</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Producto 6: Rostro y Antiseñales -->
+            <!-- COMPONENT: card-action -->
+            <article data-category="rostro" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-4">
+              <div class="flex flex-col gap-4">
+                <div class="relative rounded-DEFAULT overflow-hidden bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBS30nudyUi6SwazKyqIEXiZn8y3Y09FLQtHWqV9YhGFyVF99ympEYaL5jvQ8CDEyIndrHmybrw6Wp0_9RDhF-M_3sq4N9HUYv6crBEIOBUUL7RtrAkgfS01IPyXy0hFk1rkU10jlgGOkMuZykVWyqPt3fLw3in4OBuhiXjMg3TUBusMU90l5sJN1HkdOD0Hzh78hENrvhK09vRYhLMrMDVSKFg8BrnqQdgxWzVskwdfknrp6AyT7kXFyZFk8lGfBvXlc84TZc" alt="Agua Micelar Purificante Chronos" class="w-full h-52 object-cover">
+                  <!-- COMPONENT: badge-status -->
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 inline-flex items-center px-3 py-1 rounded-full bg-light-primary text-light-on-primary">
+                    <span class="font-body text-label-sm tabular-nums" data-design-text-token="label-sm">15% OFF</span>
+                  </span>
+                </div>
+
+                <header class="flex flex-col gap-1">
+                  <h3 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Agua Micelar Chronos</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Rostro y Antiseñales · 150 ml</p>
+                </header>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <div class="flex items-baseline gap-2">
+                  <span class="font-body text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">$18.900</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">$22.250</span>
+                </div>
+                <footer>
+                  <a href="https://wa.me/5491100000000?text=Hola!%20Quiero%20consultar%20stock%20de%20Agua%20Micelar%20Chronos" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary hover:bg-light-primary-container px-4 py-2.5 rounded-full transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                    <span class="font-body text-label-md text-center" data-design-text-token="label-md">Consultar stock por WhatsApp</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Producto 7: Cabello y Maquillaje -->
+            <!-- COMPONENT: card-action -->
+            <article data-category="cabello" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-4">
+              <div class="flex flex-col gap-4">
+                <div class="relative rounded-DEFAULT overflow-hidden bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCiDx6BAm6vtM3-G86E8YN-zxx2oNO8l4VZWYSQ48JrRuP8SPzpK0ABbia08F5SLs3EnQKUms8Fg10QU3-EjzeGMn07OQzNosluG0cDamdYg8wgOfZ00NiN1bGBw4jHPWeqC-tIJJE2cKeol_cu3d35jZp3TKHEdKIJTDljFG9OR94p71-JVxYIfRXenlE6MEKdSx7-rU4ZxWCXO1tf2LNp2iAWAOZhxq1txetnFVatts1aI-_IbfMG10igSLEqSQ" alt="Shampoo Reestructurante Natura Lumina" class="w-full h-52 object-cover">
+                  <!-- COMPONENT: badge-status -->
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 inline-flex items-center px-3 py-1 rounded-full bg-light-primary text-light-on-primary">
+                    <span class="font-body text-label-sm tabular-nums" data-design-text-token="label-sm">20% OFF</span>
+                  </span>
+                </div>
+
+                <header class="flex flex-col gap-1">
+                  <h3 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Shampoo Nutritivo Lumina</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cabello y Maquillaje · 300 ml</p>
+                </header>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <div class="flex items-baseline gap-2">
+                  <span class="font-body text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">$13.400</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">$16.750</span>
+                </div>
+                <footer>
+                  <a href="https://wa.me/5491100000000?text=Hola!%20Quiero%20consultar%20stock%20de%20Shampoo%20Nutritivo%20Lumina" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary hover:bg-light-primary-container px-4 py-2.5 rounded-full transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                    <span class="font-body text-label-md text-center" data-design-text-token="label-md">Consultar stock por WhatsApp</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Producto 8: Cabello y Maquillaje -->
+            <!-- COMPONENT: card-action -->
+            <article data-category="cabello" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-4">
+              <div class="flex flex-col gap-4">
+                <div class="relative rounded-DEFAULT overflow-hidden bg-light-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxHnVl_X2ZYUlNaw12kBq4rLDQbwsoXHdP9iSgD1ljyLiOjuTBPn4ho7D1GVEXppQd6Cq1Mh66iHHQBvBLIrZSZHCzXzem4o6lNblR2QaH7Y2bQDBBRsbyDgPkFx3GYkkiQysHGOGvZ-BAbILhHEkbz6wP0mnUnEL09DGbfiPWLhaYTJSSA0grWqmWMtO6CeOcD9-ryoFg49gqGPX8DxK9RYb08WdGgnXPU-caHJmcYXlkea-aqh7fBgYD4Q" alt="Labial Satinado Natura Una" class="w-full h-52 object-cover">
+                  <!-- COMPONENT: badge-status -->
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 inline-flex items-center px-3 py-1 rounded-full bg-light-primary text-light-on-primary">
+                    <span class="font-body text-label-sm tabular-nums" data-design-text-token="label-sm">15% OFF</span>
+                  </span>
+                </div>
+
+                <header class="flex flex-col gap-1">
+                  <h3 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Labial Satinado Natura Una</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cabello y Maquillaje · 3,5 g</p>
+                </header>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <div class="flex items-baseline gap-2">
+                  <span class="font-body text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">$19.200</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">$22.600</span>
+                </div>
+                <footer>
+                  <a href="https://wa.me/5491100000000?text=Hola!%20Quiero%20consultar%20stock%20de%20Labial%20Satinado%20Natura%20Una" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary hover:bg-light-primary-container px-4 py-2.5 rounded-full transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                    <span class="font-body text-label-md text-center" data-design-text-token="label-md">Consultar stock por WhatsApp</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Por qué comprar con una Consultora Oficial -->
+      <section id="asesoria" class="py-12 md:py-section bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-4 md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-4 flex flex-col gap-3">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Por qué comprar con una Consultora Oficial
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Atención cercana, respaldo oficial y la tranquilidad de elegir el producto indicado para vos.
+            </p>
+          </div>
+
+          <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-secondary text-light-on-secondary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified</span>
+              </span>
+              <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">
+                Productos 100% originales y con garantía Natura
+              </h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Todos los pedidos salen cerrados de fábrica, con fecha de vencimiento vigente y respaldo oficial.
+              </p>
+            </div>
+
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-secondary text-light-on-secondary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">face</span>
+              </span>
+              <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">
+                Asesoramiento gratuito según tu tipo de piel
+              </h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Te guiamos sin cargo para armar tu rutina facial, corporal o encontrar esa fragancia ideal.
+              </p>
+            </div>
+
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-secondary text-light-on-secondary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_shipping</span>
+              </span>
+              <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">
+                Entregas coordinadas en el día y medios de pago flexibles
+              </h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Envíos rápidos a domicilio y pagos por transferencia, Mercado Pago o efectivo al recibir.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Testimonios de Clientes -->
+      <section class="py-12 md:py-section bg-light-surface">
+        <div class="max-w-7xl mx-auto px-4 md:px-page-margin flex flex-col gap-10">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Lo que dicen nuestras clientas
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Experiencias reales de quienes ya confían su cuidado diario a Natura Bienestar.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <!-- Testimonio 1 -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-5">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-0.5 text-light-primary" aria-label="5 de 5 estrellas">
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  </div>
+                  <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">5/5</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  “Excelente atención. Le consulté por WhatsApp qué crema Chronos convenía para mi piel mixta y me respondió al instante. Llegó en el día impecable.”
+                </p>
+              </div>
+              <header class="flex flex-col gap-0.5 pt-2 border-t border-light-outline-variant">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Lilian Lopez</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Palermo, CABA</p>
+              </header>
+            </article>
+
+            <!-- Testimonio 2 -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-5">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-0.5 text-light-primary" aria-label="5 de 5 estrellas">
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  </div>
+                  <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">5/5</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  “Compro siempre la línea Ekos Castaña y los perfumes Kaiak. Los productos son 100% originales y siempre me avisa cuando entran en promoción del ciclo.”
+                </p>
+              </div>
+              <header class="flex flex-col gap-0.5 pt-2 border-t border-light-outline-variant">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Camila Rodríguez</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Córdoba Capital</p>
+              </header>
+            </article>
+
+            <!-- Testimonio 3 -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-5">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-0.5 text-light-primary" aria-label="5 de 5 estrellas">
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  </div>
+                  <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">5/5</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  “Necesitaba armar un regalo de último momento y me preparó un set hermoso de Tododia con bolsa de regalo. Súper recomendable por la calidez y rapidez.”
+                </p>
+              </div>
+              <header class="flex flex-col gap-0.5 pt-2 border-t border-light-outline-variant">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Lucía Fernández</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Rosario, Santa Fe</p>
+              </header>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Sección de Cierre (Call to Action final) -->
+      <section class="py-12 md:py-section bg-light-surface">
+        <div class="max-w-7xl mx-auto px-4 md:px-page-margin">
+          <div class="bg-light-surface-container border border-light-outline-variant rounded-xl px-6 py-12 md:px-12 md:py-16 flex flex-col items-center text-center gap-6">
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">redeem</span>
+            </span>
+
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance max-w-2xl" data-design-text-token="headline-lg">
+              ¿No sabés qué producto elegir o buscás un regalo?
+            </h2>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-xl" data-design-text-token="body-lg">
+              Escribime y armamos juntas la mejor opción según tus gustos, tipo de piel y presupuesto.
+            </p>
+
+            <!-- COMPONENT: button-with-icon -->
+            <a href="https://wa.me/5491100000000?text=Hola!%20Necesito%20ayuda%20para%20elegir%20un%20producto%20Natura" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon-lg" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2.5 bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary px-8 py-4 rounded-full transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+              <span class="font-body text-label-lg" data-design-text-token="label-lg">Hablá conmigo ahora y te ayudo</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 8. Pie de página (Footer) -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant py-12">
+      <div class="max-w-7xl mx-auto px-4 md:px-page-margin grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="flex flex-col gap-3">
+          <div class="inline-flex items-center gap-2">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+            </span>
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Natura Bienestar</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Cosmética vegana y sustentable con atención personalizada en toda Argentina.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h3 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Enlaces rápidos</h3>
+          <ul class="flex flex-col gap-2">
+            <li><a href="#categorias" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Categorías</a></li>
+            <li><a href="#promociones" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Promociones del ciclo</a></li>
+            <li><a href="#asesoria" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Asesoría gratuita</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h3 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Horarios de atención</h3>
+          <ul class="flex flex-col gap-1.5 font-body text-body-sm text-light-on-surface-variant">
+            <li>Lunes a Viernes: 9:00 a 19:00 hs</li>
+            <li>Sábados: 10:00 a 14:00 hs</li>
+            <li>Envíos en el día a CABA y GBA</li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h3 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Redes sociales</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-surface-variant">
+            <li>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">photo_camera</span>
+                <span>Instagram · @naturabienestar.ar</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/5491100000000" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">chat</span>
+                <span>WhatsApp Directo</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 md:px-page-margin mt-10 pt-6 border-t border-light-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+          Consultora Independiente Natura · Productos 100% originales con garantía oficial en Argentina.
+        </p>
+        <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+          © 2026 Natura Bienestar
+        </p>
+      </div>
+    </footer>
+
+  </div>
+  <script>
+    (function () {
+      var filterButtons = document.querySelectorAll('.catalog-filter-btn');
+      var productCards = document.querySelectorAll('.catalog-card');
+      var countLabel = document.getElementById('catalog-count');
+      var categoryTriggers = document.querySelectorAll('[data-category-trigger]');
+
+      function applyFilter(category) {
+        var visibleCount = 0;
+
+        productCards.forEach(function (card) {
+          var cardCat = card.getAttribute('data-category');
+          var shouldShow = category === 'todas' || cardCat === category;
+          if (shouldShow) {
+            card.classList.remove('hidden');
+            visibleCount++;
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        filterButtons.forEach(function (btn) {
+          var isActive = btn.getAttribute('data-filter') === category;
+          btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+          if (isActive) {
+            btn.classList.remove('bg-light-surface-container-low', 'text-light-on-surface-variant', 'border-light-outline-variant', 'hover:border-light-primary');
+            btn.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+          } else {
+            btn.classList.remove('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+            btn.classList.add('bg-light-surface-container-low', 'text-light-on-surface-variant', 'border-light-outline-variant', 'hover:border-light-primary');
+          }
+        });
+
+        if (countLabel) {
+          countLabel.textContent = 'Mostrando ' + visibleCount + (visibleCount === 1 ? ' producto' : ' productos');
+        }
+      }
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyFilter(btn.getAttribute('data-filter'));
+        });
+      });
+
+      categoryTriggers.forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var cat = trigger.getAttribute('data-category-trigger');
+          if (cat) {
+            applyFilter(cat);
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
